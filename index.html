@@ -10,7 +10,6 @@
         * {
             box-sizing: border-box;
         }
-
         body{
             margin: 0;
             width: 100%;
@@ -18,12 +17,13 @@
             background-color: rgb(6, 6, 6);
         }
         h1{
-            margin-left: 43%;
-            margin-top: 50px;
+            margin: 50px 0 20px;
+            text-align: center;
             color: rgb(240, 248, 255);
         }
         img {
-            margin-left: 43%;
+            display: block;
+            margin: 0 auto;
             width: 200px;
             height: 200px;
             border-radius: 50%;
@@ -31,16 +31,18 @@
             border: 5px solid rgb(34, 34, 35);
         }
         h2{
-            margin-left: 48%;
+            text-align: center;
             color: aliceblue;
         }
         fieldset{
             border-radius: 20px;
              border: 5px solid rgb(34, 34, 35);
-            margin-left: 39%;
-            width: 320px;
-            height: 335px;
-            margin-top: 20px;
+            margin-left: auto;
+            margin-right: auto;
+            width: 90%;
+            max-width: 450px;
+            height: auto;
+            padding: 20px 15px;
             background-color: rgb(29, 28, 28);
         }
         i{
@@ -52,6 +54,23 @@
             font-size: 18px;
             color: rgb(217, 143, 68);
         }
+        
+         @media  screen and (max-width: 600px)   
+        {
+             h1 {
+             font-size: 28px;
+            }
+            img{
+              width: 180px;
+              height: 180px;
+             }
+            a {
+              font-size: 15px;
+            }
+            i{
+                font-size: 25px;
+            }
+        }   
     </style>
     <body>
         <h1>I'M {ادهم مدكور}</h1>
